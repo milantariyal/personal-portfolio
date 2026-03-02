@@ -1,0 +1,20 @@
+body {
+  margin: 0;
+}
+
+.container {
+  /* min-height: 100vh;          full screen height */
+  display: flex;
+  justify-content: center;    /* center horizontally */
+  align-items: center;        /* center vertically */
+}
+
+.cv-img {
+  max-width: 100%;
+  height: auto;
+  align-items: center;
+}
+
+*{
+    background-color: black;
+}
